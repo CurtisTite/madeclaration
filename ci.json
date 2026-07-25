@@ -1,0 +1,104 @@
+{
+  "pays": "Côte d'Ivoire",
+  "devise": "FCFA",
+  "avertissement": "Valeurs indicatives et simplifiées à des fins pédagogiques (seuils et taux résumés à partir des textes en vigueur début 2026 : CGI, réforme des régimes fiscaux 2021-2022). Elles doivent être confirmées auprès de la Direction Générale des Impôts (DGI) ou d'un expert-comptable avant toute décision.",
+  "tva": {
+    "taux_standard": 18,
+    "note": "La TVA s'applique dans les régimes réels (réel simplifié et réel normal). Les régimes forfaitaires (Entreprenant / Impôt Synthétique) n'ouvrent pas droit à facturation de la TVA."
+  },
+  "regimes": [
+    {
+      "id": "entreprenant",
+      "nom": "Régime de l'Entreprenant / Impôt Synthétique",
+      "ca_min": 0,
+      "ca_max": 50000000,
+      "type": "forfaitaire",
+      "taux": "7% du CA TTC (5% pour les adhérents d'un Centre de Gestion Agréé - CGA)",
+      "obligations": [
+        "Tenue d'une comptabilité de trésorerie simplifiée",
+        "Déclaration et paiement annuels de l'impôt synthétique",
+        "Pas de TVA à facturer ni à déduire"
+      ]
+    },
+    {
+      "id": "intermediaire",
+      "nom": "Régime forfaitaire étendu (option Réel Simplifié possible dès 100M FCFA)",
+      "ca_min": 50000001,
+      "ca_max": 200000000,
+      "type": "forfaitaire_ou_option",
+      "taux": "Base forfaitaire similaire à l'Entreprenant, avec option volontaire pour le Réel Simplifié à partir de 100 000 000 FCFA de CA TTC",
+      "obligations": [
+        "Suivi rapproché du chiffre d'affaires cumulé (changement de régime possible après 3 exercices consécutifs au-delà du seuil)",
+        "Étude d'opportunité de l'option pour le régime réel simplifié (déduction de la TVA, image professionnelle)"
+      ]
+    },
+    {
+      "id": "reel_simplifie",
+      "nom": "Réel Simplifié d'Imposition (RSI)",
+      "ca_min": 200000001,
+      "ca_max": 500000000,
+      "type": "reel",
+      "taux": "Impôt sur les Bénéfices (BIC/BA) au taux de droit commun, TVA à 18% facturée et déductible, Impôt Minimum Forfaitaire (IMF) de 0,5% du CA TTC (minimum 3 000 000 FCFA)",
+      "obligations": [
+        "Comptabilité complète tenue selon le système normal ou allégé du SYSCOHADA",
+        "Déclarations mensuelles de TVA",
+        "Déclaration annuelle de résultat (BIC/BA) et paiement de l'IMF",
+        "Contribution des patentes",
+        "Retenues à la source sur salaires (ITS) si personnel employé"
+      ]
+    },
+    {
+      "id": "reel_normal",
+      "nom": "Réel Normal d'Imposition (RNI)",
+      "ca_min": 500000001,
+      "ca_max": null,
+      "type": "reel",
+      "taux": "Impôt sur les Bénéfices au taux de droit commun (25% pour les personnes morales, hors secteurs spécifiques), TVA à 18%, IMF de 0,5% du CA TTC",
+      "obligations": [
+        "Comptabilité complète et certifiée (système normal SYSCOHADA)",
+        "Déclarations mensuelles de TVA et acomptes d'impôt sur les bénéfices",
+        "Dépôt des états financiers au greffe / DGI",
+        "Contribution des patentes, Taxe Spéciale d'Équipement (TSE)",
+        "Suivi renforcé recommandé par un expert-comptable ou un commissaire aux comptes selon le statut"
+      ]
+    }
+  ],
+  "obligations_transverses": {
+    "salaries": {
+      "seuil_declaration_employeur": 1,
+      "obligations": [
+        "Immatriculation employeur à la CNPS (Caisse Nationale de Prévoyance Sociale)",
+        "Déclaration et versement des cotisations sociales (CNPS) et de l'ITS chaque mois",
+        "Tenue d'un registre du personnel et respect du Code du travail"
+      ]
+    },
+    "export": {
+      "obligations": [
+        "Immatriculation au Commerce Extérieur si opérations d'exportation régulières",
+        "Les exportations sont en principe exonérées de TVA (taux zéro) sous réserve de justificatifs douaniers",
+        "Vérifier l'éligibilité aux régimes du Code des Investissements pour les activités exportatrices"
+      ]
+    },
+    "local_commercial": {
+      "obligations": [
+        "Contribution des patentes calculée selon l'activité et la valeur locative du local",
+        "Conformité aux normes d'urbanisme commercial et, selon l'activité, aux autorisations sectorielles (santé, restauration, etc.)"
+      ]
+    },
+    "associes": {
+      "obligations": [
+        "Formalisation des statuts et du pacte d'associés",
+        "Tenue des procès-verbaux d'assemblées générales",
+        "Immatriculation au RCCM avec mise à jour en cas de changement d'actionnariat",
+        "Vigilance sur les conventions réglementées entre associés et société"
+      ]
+    },
+    "emprunt": {
+      "obligations": [
+        "Préparation d'un dossier financier solide (bilan prévisionnel, plan de trésorerie) pour l'établissement prêteur",
+        "Analyse des ratios d'endettement et des garanties exigées avant signature",
+        "Vérification du traitement fiscal des intérêts d'emprunt (déductibilité, limites de sous-capitalisation le cas échéant)"
+      ]
+    }
+  }
+}

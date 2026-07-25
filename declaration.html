@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma Déclaration — Diagnostic fiscal et comptable de votre entreprise</title>
+<meta name="description" content="Répondez à 10 questions sur votre projet d'entreprise et recevez un diagnostic des risques, obligations fiscales et comptables applicables en Côte d'Ivoire ou au Sénégal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Aller au contenu principal</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">MD</span>
+      Ma Déclaration
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="declaration.html" aria-current="page">Ma Déclaration</a></li>
+        <li><a href="comptable.html">Mon Comptable</a></li>
+        <li><a href="ressources.html">Ressources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="dashboard.html" class="btn btn-secondary">Se connecter</a>
+        <a href="declaration.html" class="btn btn-primary">Commencer</a>
+      </div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteHeader" aria-label="Ouvrir le menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="#0B1F3A" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section style="padding-top: var(--space-5); padding-bottom: var(--space-6);">
+    <div class="container">
+
+      <div class="wizard" id="wizardRoot">
+
+        <!-- Barre de progression -->
+        <div class="wizard-progress">
+          <div class="wizard-progress-track">
+            <div class="wizard-progress-fill" id="progressFill"></div>
+          </div>
+          <div class="wizard-progress-meta">
+            <span id="progressLabel">Question 1 sur 10</span>
+            <div class="wizard-steps-dots" id="stepsDots" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Carte de question (remplie dynamiquement par assistant.js) -->
+        <div class="wizard-card" id="wizardCard">
+          <span class="eyebrow" id="questionEyebrow">Ma Déclaration</span>
+          <h2 id="questionTitle">Chargement…</h2>
+          <p class="question-help" id="questionHelp"></p>
+          <div id="questionBody"></div>
+
+          <div class="wizard-nav">
+            <button class="btn btn-secondary" id="btnPrev" type="button">← Précédent</button>
+            <button class="btn btn-primary" id="btnNext" type="button">Continuer →</button>
+          </div>
+        </div>
+
+        <!-- Résultat du diagnostic (masqué jusqu'à la fin) -->
+        <div class="wizard-card" id="resultCard" style="display:none;">
+          <span class="eyebrow">Votre diagnostic</span>
+          <h2 id="resultTitle">Résultat</h2>
+          <p class="question-help" id="resultSubtitle"></p>
+
+          <div class="diagnostic-summary" id="diagnosticSummary"></div>
+
+          <div class="diagnostic-block">
+            <h3>⚑ Risques potentiels</h3>
+            <div class="diagnostic-list" id="listRisques"></div>
+          </div>
+
+          <div class="diagnostic-block">
+            <h3>◆ Points d'attention</h3>
+            <div class="diagnostic-list" id="listAttention"></div>
+          </div>
+
+          <div class="diagnostic-block">
+            <h3>▤ Obligations comptables et fiscales</h3>
+            <div class="diagnostic-list" id="listObligations"></div>
+          </div>
+
+          <div class="diagnostic-block">
+            <h3>→ Prochaines étapes</h3>
+            <div class="diagnostic-list" id="listNext"></div>
+          </div>
+
+          <div class="recommend-banner" id="recommendBanner" style="display:none;">
+            <span aria-hidden="true" style="font-size:1.4rem;">☎</span>
+            <p>Votre profil présente des points sensibles : nous recommandons de consulter un expert-comptable avant de finaliser votre déclaration d'existence.</p>
+          </div>
+
+          <div class="wizard-nav">
+            <button class="btn btn-secondary" id="btnRestart" type="button">Recommencer</button>
+            <a href="comptable.html" class="btn btn-primary" id="btnFindAccountant">Trouver un comptable →</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <span>© 2026 Ma Déclaration &amp; Mon Comptable.</span>
+      <span>Diagnostic indicatif — ne remplace pas l'avis d'un professionnel.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/navigation.js"></script>
+<script src="js/assistant.js"></script>
+</body>
+</html>

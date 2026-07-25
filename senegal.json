@@ -1,0 +1,91 @@
+{
+  "pays": "Sénégal",
+  "devise": "FCFA",
+  "avertissement": "Valeurs indicatives et simplifiées à des fins pédagogiques (seuils et taux résumés à partir du Code Général des Impôts en vigueur début 2026). Elles doivent être confirmées auprès de la Direction Générale des Impôts et des Domaines (DGID) ou d'un expert-comptable avant toute décision.",
+  "tva": {
+    "taux_standard": 18,
+    "seuil_assujettissement": 50000000,
+    "note": "En dessous de 50 000 000 FCFA de chiffre d'affaires annuel TTC, l'entreprise ne facture pas la TVA et relève en principe de la Contribution Globale Unique (CGU)."
+  },
+  "regimes": [
+    {
+      "id": "cgu",
+      "nom": "Contribution Globale Unique (CGU)",
+      "ca_min": 0,
+      "ca_max": 50000000,
+      "type": "forfaitaire",
+      "taux": "Impôt unique forfaitaire selon barème DGID, tenant lieu d'impôt sur le revenu, de TVA et de certaines taxes locales",
+      "obligations": [
+        "Déclaration annuelle simplifiée à la DGID",
+        "Comptabilité allégée (recettes-dépenses)",
+        "Pas de TVA facturée ni déductible"
+      ]
+    },
+    {
+      "id": "reel_simplifie",
+      "nom": "Régime du Réel Simplifié",
+      "ca_min": 50000001,
+      "ca_max": 100000000,
+      "type": "reel",
+      "taux": "Impôt sur les Sociétés (ou revenu selon la forme juridique) au taux de droit commun, TVA à 18% facturée et déductible",
+      "obligations": [
+        "Comptabilité complète selon le référentiel SYSCOHADA",
+        "Déclarations de TVA périodiques auprès de la DGID",
+        "Déclaration annuelle de résultat",
+        "Facturation électronique selon les obligations en vigueur"
+      ]
+    },
+    {
+      "id": "reel_normal",
+      "nom": "Régime du Réel Normal",
+      "ca_min": 100000001,
+      "ca_max": null,
+      "type": "reel",
+      "taux": "Impôt sur les Sociétés au taux de droit commun (30% pour les sociétés de droit commun, sauf régimes particuliers), TVA à 18%",
+      "obligations": [
+        "Comptabilité complète et certifiée (SYSCOHADA)",
+        "Déclarations mensuelles de TVA et acomptes d'impôt sur les sociétés",
+        "Dépôt des états financiers",
+        "Accompagnement par un expert-comptable ou commissaire aux comptes recommandé selon le statut"
+      ]
+    }
+  ],
+  "obligations_transverses": {
+    "salaries": {
+      "seuil_declaration_employeur": 1,
+      "obligations": [
+        "Immatriculation employeur à l'IPRES (retraite) et à la Caisse de Sécurité Sociale (CSS)",
+        "Déclaration et versement mensuels des cotisations sociales et des retenues sur salaires",
+        "Tenue d'un registre du personnel conforme au Code du travail"
+      ]
+    },
+    "export": {
+      "obligations": [
+        "Immatriculation adaptée au commerce extérieur pour les opérations d'exportation régulières",
+        "Les exportations bénéficient en principe du taux zéro de TVA sous réserve de justificatifs douaniers",
+        "Vérifier l'éligibilité aux régimes de promotion des exportations"
+      ]
+    },
+    "local_commercial": {
+      "obligations": [
+        "Patente et taxes locales selon la commune d'implantation",
+        "Conformité aux autorisations sectorielles applicables (santé, restauration, ICPE, etc.)"
+      ]
+    },
+    "associes": {
+      "obligations": [
+        "Formalisation des statuts et du pacte d'associés",
+        "Tenue des procès-verbaux d'assemblées générales",
+        "Immatriculation et mises à jour au RCCM en cas de changement d'actionnariat",
+        "Vigilance sur les conventions réglementées"
+      ]
+    },
+    "emprunt": {
+      "obligations": [
+        "Constitution d'un dossier financier solide (bilan prévisionnel, plan de trésorerie)",
+        "Analyse des garanties exigées et des ratios d'endettement avant signature",
+        "Vérification du traitement fiscal des intérêts d'emprunt"
+      ]
+    }
+  }
+}
